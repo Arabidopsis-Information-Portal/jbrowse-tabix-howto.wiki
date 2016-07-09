@@ -7,10 +7,10 @@ How-To view remotely-located tabix-indexed files in JBrowse
 
 The following how-to explains the steps to prepare and upload *tabix*-indexed Genomic Data Format (GFF3, BED, VCF) files into the *CyVerse Data Store* and visualize them in a Genome Browser instance like *JBrowse*.
 
-* [Background Information](../Background-Information)
-* [Requirements](../Requirements)
+* [Background Information](Background-Information)
+* [Requirements](Requirements)
 * Processing, Storing and Viewing the data in JBrowse
-    - [Genomic Feature Format (GFF3)](../Steps-to-process-GFF3-files) files
+    - [Genomic Feature Format (GFF3)](Steps-to-process-GFF3-files) files
     - [Browser Extensible Data (BED)]() files
     - [Variant Call Format (VCF)]() files
 
