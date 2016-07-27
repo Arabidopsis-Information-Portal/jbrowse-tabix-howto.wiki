@@ -9,6 +9,7 @@ The following how-to explains the steps to prepare and upload *tabix*-indexed Ge
 
 * [Background Information](Background-Information)
 * [Requirements](Requirements)
+* [Connect to the CyVerse Data Store via iCommands](Connect-to-CyVerse-Data-Store-via-iCommands) (one-time)
 * Processing, Storing and Viewing the data in JBrowse
     - [Genomic Feature Format (GFF3)](Steps-to-process-GFF3-files) files
     - [Browser Extensible Data (BED)]() files
