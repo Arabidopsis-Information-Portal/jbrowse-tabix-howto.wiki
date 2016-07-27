@@ -28,7 +28,7 @@ uorf_60_araport11.sorted.gff   uorf_60_araport11.sorted.gff.gz
 $ tabix -p gff uorf_60_araport11.sorted.gff.gz
 	```
 
-+ **Step 3**: Connect to the CyVerse Data Store via iCommands, [instructions available here](Connecting-to-CyVerse-Data-Store-via-iCommands). 
++ **Step 3**: Connect to the CyVerse Data Store via iCommands, [instructions available here](Connect-to-CyVerse-Data-Store-via-iCommands). 
 
 + **Step 4**: Push the `tabix`-indexed GFF3 into the CyVerse Data Store and change permissions to enable `anonymous` access.
 
