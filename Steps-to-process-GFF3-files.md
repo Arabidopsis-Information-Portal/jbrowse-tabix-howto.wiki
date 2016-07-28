@@ -6,6 +6,7 @@ Original Data File: <http://biocluster.ucr.edu/~tgirke/projects/Julia_RFP-Seq_20
 
 + **Step 1**: Pre-process the GFF3 file.
     + Make sure that the features in the GFF3 file are sorted by chromosome start coordinates.
+    + Make sure that the reference sequence identifiers are of the form: `Chr[1-5CM]`
     + Make sure that the file does not contain any blank line(s).
 
 	```
@@ -28,7 +29,7 @@ uorf_60_araport11.sorted.gff   uorf_60_araport11.sorted.gff.gz
 $ tabix -p gff uorf_60_araport11.sorted.gff.gz
 	```
 
-+ **Step 3**: Connect to the CyVerse Data Store via iCommands, [instructions available here](Connect-to-CyVerse-Data-Store-via-iCommands). 
++ **Step 3**: Connect to the CyVerse Data Store via iCommands, [instructions available here](Connect-to-CyVerse-Data-Store-via-iCommands).
 
 + **Step 4**: Push the `tabix`-indexed GFF3 into the CyVerse Data Store and change permissions to enable `anonymous` access.
 
@@ -59,7 +60,7 @@ https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/uorf_60_ar
 ```
 
 + **Step 6**: Temporarily load the files and view on the Araport JBrowse instance
-	+ Visit Araport JBrowse: [https://apps.araport.org/jbrowse-1.12.2/?data=sandbox-data](https://apps.araport.org/jbrowse-1.12.2/?data=sandbox-data)
+	+ Visit Araport JBrowse: [https://apps.araport.org/jbrowse-1.x.x/?data=sandbox-data](https://apps.araport.org/jbrowse-1.x.x/?data=sandbox-data)
 
 	+ Navigate to the ***File*** menu and choose the ***Open track file or URL*** option.  
 	![JBrowse File Menu](assets/jbrowse-file-menu.png)  
@@ -107,4 +108,4 @@ $ ils
 	<https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/uorf_tracks.conf>
 
 	+ The Araport team will review the track configuration and populate into the persistent track store, ready for viewing by the public, as seen below:  	
-	![JBrowse Remote Track Loaded - Visible in TrackList](assets/jbrowse-remote-track-loaded.png)
+	![JBrowse Remote Track Loaded - Visible in TrackList](assets/jbrowse-remote-gff3-track-loaded.png)

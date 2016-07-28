@@ -34,5 +34,5 @@ $ export LD_LIBRARY_PATH=$PWD/gt-1.5.8-Linux_x86_64-64bit-barebone/lib:$LD_LIBRA
 $ wget https://pods.iplantcollaborative.org/wiki/download/attachments/6720192/icommands-3.3.1-linux-autobuf.tgz
 $ export PATH=$PWD/icommands-3.3.1-linux-autobuf/bin:$PATH
 	```
-	
-+ [JBrowse v1.12.2 or higher](https://github.com/GMOD/jbrowse/releases): The latest release of JBrowse v1.12.2 or higher is required, since it enables support for *{GFF3,BED,VCF}Tabix* indexed genomic feature format files.
+
++ [JBrowse v1.x.x `master`](https://github.com/GMOD/jbrowse/releases): The bleeding-edge code of JBrowse v1.x.x `master branch` is required, since it enables support for *{GFF3,BED,VCF}Tabix* indexed genomic feature format files.
