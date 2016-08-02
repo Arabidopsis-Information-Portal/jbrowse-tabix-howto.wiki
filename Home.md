@@ -2,10 +2,10 @@
 Arabidopsis Information Portal
 * * *
 
-How-To view remotely-located tabix-indexed files in JBrowse
+How-To view remotely-located Genomic Data Format files in JBrowse
 
 
-The following how-to explains the steps to prepare and upload *tabix*-indexed Genomic Data Format (GFF3, BED, VCF) files into the *CyVerse Data Store* and visualize them in a Genome Browser instance like *JBrowse*.
+The following how-to explains the steps to prepare and upload *tabix*-indexed Genomic Data Format (GFF3, BED, VCF) files or other indexed/binary file formats (BAM and BigWig) into the *CyVerse Data Store* and visualize them in a Genome Browser instance like *JBrowse*.
 
 * [Background Information](Background-Information)
 * [Requirements](Requirements)
@@ -14,6 +14,7 @@ The following how-to explains the steps to prepare and upload *tabix*-indexed Ge
     - [Genomic Feature Format (GFF3)](Steps-to-process-GFF3-files) files
     - [Browser Extensible Data (BED)](Steps-to-process-BED-files) files
     - [Variant Call Format (VCF)](Steps-to-process-VCF-files) files
+    - [bigWig](Steps-to-process-bigWig-files) files
 
 * * *
 

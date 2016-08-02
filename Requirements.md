@@ -14,6 +14,18 @@ $ make
 $ export PATH=$PWD/htslib-1.3.1:$PATH
 	```
 
++ [SAMtools](http://www.htslib.org/download/) package to sort and index SAM/BAM format files: Download latest release of SAMtools from <https://github.com/samtools/samtools/releases/latest/>
+
+	```
+#### download, extract and build the package
+#### add folder to PATH
+$ wget https://github.com/samtools/samtools/releases/download/1.3.1/samtools-1.3.1.tar.bz2
+$ tar jxvf samtools-1.3.1.tar.bz2
+$ cd samtools-1.3.1
+$ make
+$ export PATH=$PWD/samtools-1.3.1:$PATH
+	```
+
 + [Genometools](http://genometools.org/) package to pre-process GFF3 file for tabix compatibility: Download latest release from <http://genometools.org/pub/binary_distributions>
 
 	```
