@@ -14,6 +14,7 @@ The following how-to explains the steps to prepare and upload *tabix*-indexed Ge
     - [Genomic Feature Format (GFF3)](Steps-to-process-GFF3-files) files
     - [Browser Extensible Data (BED)](Steps-to-process-BED-files) files
     - [Variant Call Format (VCF)](Steps-to-process-VCF-files) files
+    - [Sequence Alignment/Map Format (SAM/BAM)](Steps-to-process-BAM-files) files
     - [bigWig](Steps-to-process-bigWig-files) files
 
 * * *
