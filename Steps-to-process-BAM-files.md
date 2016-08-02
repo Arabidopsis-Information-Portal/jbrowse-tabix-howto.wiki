@@ -95,10 +95,10 @@ urlTemplate = https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/sh
 	```
 #### transfer local file onto the remote CyVerse data store directory
 $ ls *.conf
-Athaliana_pollen_juncs_Loraine_et_al_2013.conf
+drought_control_2_mm.conf
 $ icd /iplant/home/vivek/share
-$ iput Athaliana_pollen_juncs_Loraine_et_al_2013.conf
-$ ichmod read anonymous Athaliana_pollen_juncs_Loraine_et_al_2013.conf
+$ iput drought_control_2_mm.conf
+$ ichmod read anonymous drought_control_2_mm.conf
 $ ils
 	drought_control_2.mm.sorted.bam
 	drought_control_2.mm.sorted.bam.bai
