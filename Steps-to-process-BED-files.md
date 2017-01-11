@@ -51,13 +51,13 @@ $ ichmod -rV read anonymous /iplant/home/vivek/share
 	```
 + **Step 5**: Prepare anonymous access URLs for files uploaded to CyVerse Data Store
 
-The CyVerse Data Store presents files for HTTP access via the following URL prefix: **https://de.iplantcollaborative.org/anon-files/**
+The CyVerse Data Store presents files for HTTP access via the following URL prefix: **https://de.cyverse.org/anon-files/**
 
 Based on this, the URLs to access our BED file + Tabix index will be as follows:
 
 ```
-https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/Athaliana_pollen_juncs.sorted.bed.gz
-https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/Athaliana_pollen_juncs.sorted.bed.gz.tbi
+https://de.cyverse.org/anon-files/iplant/home/vivek/share/Athaliana_pollen_juncs.sorted.bed.gz
+https://de.cyverse.org/anon-files/iplant/home/vivek/share/Athaliana_pollen_juncs.sorted.bed.gz.tbi
 ```
 
 + **Step 6**: Temporarily load the files and view on the Araport JBrowse instance
@@ -87,7 +87,7 @@ storeClass  = JBrowse/Store/SeqFeature/BEDTabix
 type        = JBrowse/View/Track/CanvasFeatures
 category    = Community Data Tracks
 key         = Arabidopsis pollen RNA-seq TopHat Junctions (Loraine, A. E. et al., 2013)
-urlTemplate = https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/Athaliana_pollen_juncs.sorted.bed.gz
+urlTemplate = https://de.cyverse.org/anon-files/iplant/home/vivek/share/Athaliana_pollen_juncs.sorted.bed.gz
 	```  
 
 	+ Push the config file into the **CyVerse Data Store** and change permissions to enable `anonymous` access
@@ -106,7 +106,7 @@ $ ils
 ```
 
 	+ Share the path to your track config file via the [Araport Contact Us Form](https://www.araport.org/contact-us/) or via email to <mailto:araport@jcvi.org>. For example, in this case, the URL to the track config file would be:
-	<https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/Athaliana_pollen_juncs_Loraine_et_al_2013.conf>
+	<https://de.cyverse.org/anon-files/iplant/home/vivek/share/Athaliana_pollen_juncs_Loraine_et_al_2013.conf>
 
 	+ The Araport team will review the track configuration and populate into the persistent track store, ready for viewing by the public, as seen below:  	
 	![JBrowse Remote Track Loaded - Visible in TrackList](assets/jbrowse-remote-bed-track-loaded.png)

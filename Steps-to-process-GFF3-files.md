@@ -50,13 +50,13 @@ $ ichmod -rV read anonymous /iplant/home/vivek/share
 	```
 + **Step 5**: Prepare anonymous access URLs for files uploaded to CyVerse Data Store
 
-The CyVerse Data Store presents files for HTTP access via the following URL prefix: **https://de.iplantcollaborative.org/anon-files/**
+The CyVerse Data Store presents files for HTTP access via the following URL prefix: **https://de.cyverse.org/anon-files/**
 
 Based on this, the URLs to access our GFF3 file + Tabix index will be as follows:
 
 ```
-https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/uorf_60_araport11.sorted.gff.gz
-https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/uorf_60_araport11.sorted.gff.gz.tbi
+https://de.cyverse.org/anon-files/iplant/home/vivek/share/uorf_60_araport11.sorted.gff.gz
+https://de.cyverse.org/anon-files/iplant/home/vivek/share/uorf_60_araport11.sorted.gff.gz.tbi
 ```
 
 + **Step 6**: Temporarily load the files and view on the Araport JBrowse instance
@@ -86,7 +86,7 @@ storeClass  = JBrowse/Store/SeqFeature/GFF3Tabix
 type        = JBrowse/View/Track/CanvasFeatures
 category    = Community Data Tracks
 key         = Araport11 Upstream ORFs (Bailey-Serres et al., Personal Communication)
-urlTemplate = https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/uorf_60_araport11.sorted.gff.gz
+urlTemplate = https://de.cyverse.org/anon-files/iplant/home/vivek/share/uorf_60_araport11.sorted.gff.gz
 	```  
 
 	+ Push the config file into the **CyVerse Data Store** and change permissions to enable `anonymous` access
@@ -105,7 +105,7 @@ $ ils
 ```
 
 	+ Share the path to your track config file via the [Araport Contact Us Form](https://www.araport.org/contact-us/) or via email to <mailto:araport@jcvi.org>. For example, in this case, the URL to the track config file would be:
-	<https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/uorf_tracks.conf>
+	<https://de.cyverse.org/anon-files/iplant/home/vivek/share/uorf_tracks.conf>
 
 	+ The Araport team will review the track configuration and populate into the persistent track store, ready for viewing by the public, as seen below:  	
 	![JBrowse Remote Track Loaded - Visible in TrackList](assets/jbrowse-remote-gff3-track-loaded.png)

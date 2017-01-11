@@ -51,12 +51,12 @@ $ ichmod -rV read anonymous /iplant/home/vivek/share
 	```
 + **Step 4**: Prepare anonymous access URLs for files uploaded to CyVerse Data Store
 
-The CyVerse Data Store presents files for HTTP access via the following URL prefix: **https://de.iplantcollaborative.org/anon-files/**
+The CyVerse Data Store presents files for HTTP access via the following URL prefix: **https://de.cyverse.org/anon-files/**
 
 Based on this, the URL to access our bigWig file will be as follows:
 
 ```
-https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/GSM2066569_AGO3_IP.bw
+https://de.cyverse.org/anon-files/iplant/home/vivek/share/GSM2066569_AGO3_IP.bw
 ```
 
 + **Step 5**: Temporarily load the file and view on the Araport JBrowse instance
@@ -88,7 +88,7 @@ type        = JBrowse/View/Track/Wiggle/XYPlot
 autoscale   = local
 category    = Community Data Tracks
 key         = AGO3 seedling miRNA-seq GEO:GSM2066569 (Liu, X. et al., 2016)
-urlTemplate = https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/GSM2066569_AGO3_IP.bw
+urlTemplate = https://de.cyverse.org/anon-files/iplant/home/vivek/share/GSM2066569_AGO3_IP.bw
 	```  
 
 	+ Push the config file into the **CyVerse Data Store** and change permissions to enable `anonymous` access
@@ -106,7 +106,7 @@ $ ils
 ```
 
 	+ Share the path to your track config file via the [Araport Contact Us Form](https://www.araport.org/contact-us/) or via email to <mailto:araport@jcvi.org>. For example, in this case, the URL to the track config file would be:
-	<https://de.iplantcollaborative.org/anon-files/iplant/home/vivek/share/GSM2066569_AGO3_IP.conf>
+	<https://de.cyverse.org/anon-files/iplant/home/vivek/share/GSM2066569_AGO3_IP.conf>
 
 	+ The Araport team will review the track configuration and populate into the persistent track store, ready for viewing by the public, as seen below:  	
 	![JBrowse Remote Track Loaded - Visible in TrackList](assets/jbrowse-remote-bigwig-track-loaded.png)
