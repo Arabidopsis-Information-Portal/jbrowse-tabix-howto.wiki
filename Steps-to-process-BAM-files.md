@@ -64,10 +64,10 @@ https://de.cyverse.org/anon-files/iplant/home/vivek/share/drought_control_2.mm.s
 	+ Visit Araport JBrowse: [https://apps.araport.org/jbrowse-1.x.x/?data=sandbox-data](https://apps.araport.org/jbrowse-1.x.x/?data=sandbox-data)
 
 	+ Navigate to the ***File*** menu and choose the ***Open track file or URL*** option.  
-	![JBrowse File Menu](../assets/jbrowse-file-menu.png)  
+	![JBrowse File Menu](assets/jbrowse-file-menu.png)  
 
 	+ Copy and paste the anonymous access URLs into the ***Remote URLs - one per line*** text box. Once JBrowse recognizes valid URLs, the ***Files and URLs*** panel (located in the middle) will be updated, and simultaneously the ***New tracks*** panel (located at the bottom) updates with a new track entry showing an auto-populated track label, track glyph type and controls for advanced configuration.  
-	![JBrowse Load Remote File by URL](../assets/jbrowse-load-remote-bam.png)  
+	![JBrowse Load Remote File by URL](assets/jbrowse-load-remote-bam.png)  
 	You can repeat the above steps multiple times to add one or more files of interest.
 
 	+ Once all files have been staged, either choose ***Open Immediately*** to see the data promptly after clicking the **Open** button or choose ***Add to tracks*** to populate the track selector on the left hand side of the JBrowse window with a list of remotely loaded resources (it will appear at the top of the list, under the category named ***Local tracks***).  
@@ -109,4 +109,4 @@ https://de.cyverse.org/anon-files/iplant/home/vivek/share/drought_control_2.mm.s
 	<https://de.cyverse.org/anon-files/iplant/home/vivek/share/drought_control_2_mm.conf>
 
 	+ The Araport team will review the track configuration and populate into the persistent track store, ready for viewing by the public, as seen below:  	
-	![JBrowse Remote Track Loaded - Visible in TrackList](../assets/jbrowse-remote-bam-track-loaded.png)
+	![JBrowse Remote Track Loaded - Visible in TrackList](assets/jbrowse-remote-bam-track-loaded.png)
